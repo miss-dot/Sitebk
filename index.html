@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Найпопулярніші книги</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">📚 Книжковий світ</div>
+            <ul class="nav-links">
+                <li><a href="#home">Головна</a></li>
+                <li><a href="#books">Книги</a></li>
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Меню">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Найпопулярніші книги</h1>
+                <p>Відкрийте для себе світ захопливих історій та нових знань</p>
+                <a href="#books" class="btn">Переглянути колекцію</a>
+            </div>
+        </section>
+
+        <section id="books" class="books">
+            <h2>Топ книги</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Усі</button>
+                <button class="filter-btn" data-filter="fiction">Художня</button>
+                <button class="filter-btn" data-filter="nonfiction">Нон-фікшн</button>
+                <button class="filter-btn" data-filter="classic">Класика</button>
+            </div>
+            <div class="books-grid" id="booksGrid">
+                <!-- Книги додаються через JavaScript -->
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2>Про нас</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Ми — команда книголюбів, яка прагне ділитися найкращими літературними творами з усім світом. Наша місія — допомогти вам знайти книгу, яка змінить ваше життя.</p>
+                    <p>З 2020 року ми відібрали понад 1000 книг та допомогли тисячам читачів знайти своє натхнення.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1500">0</span>
+                        <span class="stat-label">Книг у колекції</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50000">0</span>
+                        <span class="stat-label">Щасливих читачів</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="120">0</span>
+                        <span class="stat-label">Авторів</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Зв'яжіться з нами</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Ім'я</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Повідомлення</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Найпопулярніші книги. Всі права захищено.</p>
+        <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
